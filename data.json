@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T21:06:35.605256+00:00",
+  "generated": "2026-12-01T03:29:15.043713+00:00",
   "metrics": {
     "spy": {
       "name": "S&P 500 ETF (SPY)",
@@ -7,10 +7,6 @@
       "description": "SPDR S&P 500 ETF Trust",
       "ticker": "SPY",
       "data": [
-        [
-          1732856400000,
-          588.96
-        ],
         [
           1733115600000,
           590.01
@@ -193,7 +189,7 @@
         ],
         [
           1738904400000,
-          589.19
+          589.2
         ],
         [
           1739163600000,
@@ -241,7 +237,7 @@
         ],
         [
           1740546000000,
-          583.09
+          583.08
         ],
         [
           1740632400000,
@@ -593,7 +589,7 @@
         ],
         [
           1751515200000,
-          616.95
+          616.96
         ],
         [
           1751860800000,
@@ -973,7 +969,7 @@
         ],
         [
           1763355600000,
-          658.57
+          658.56
         ],
         [
           1763442000000,
@@ -2006,12 +2002,16 @@
         [
           1795755600000,
           728.32
+        ],
+        [
+          1796014800000,
+          732.92
         ]
       ],
-      "latest": 728.32,
-      "change_1d_pct": 1.62,
-      "change_1w_pct": 1.74,
-      "change_1m_pct": -5.7
+      "latest": 732.92,
+      "change_1d_pct": 0.63,
+      "change_1w_pct": 6.25,
+      "change_1m_pct": -4.74
     },
     "btc": {
       "name": "Bitcoin",
@@ -2019,14 +2019,6 @@
       "description": "Bitcoin USD",
       "ticker": "BTC-USD",
       "data": [
-        [
-          1732838400000,
-          97461.52
-        ],
-        [
-          1732924800000,
-          96449.05
-        ],
         [
           1733011200000,
           97279.79
@@ -4941,13 +4933,17 @@
         ],
         [
           1795910400000,
-          59874.45
+          59959.48
+        ],
+        [
+          1796083200000,
+          60313.1
         ]
       ],
-      "latest": 59874.45,
-      "change_1d_pct": 0.93,
-      "change_1w_pct": 0.21,
-      "change_1m_pct": -19.72
+      "latest": 60313.1,
+      "change_1d_pct": 0.59,
+      "change_1w_pct": -0.11,
+      "change_1m_pct": -19.82
     },
     "treasury_10y": {
       "name": "10-Year Treasury Yield",
@@ -4955,14 +4951,6 @@
       "description": "CBOE 10-Year Treasury Note Yield Index",
       "ticker": "^TNX",
       "data": [
-        [
-          1732687200000,
-          4.24
-        ],
-        [
-          1732860000000,
-          4.18
-        ],
         [
           1733119200000,
           4.2
@@ -6958,12 +6946,16 @@
         [
           1795759200000,
           4.94
+        ],
+        [
+          1796018400000,
+          4.92
         ]
       ],
-      "latest": 4.94,
-      "change_1d_pct": 1.86,
-      "change_1w_pct": -2.18,
-      "change_1m_pct": -2.18
+      "latest": 4.92,
+      "change_1d_pct": -0.4,
+      "change_1w_pct": 0.2,
+      "change_1m_pct": -1.4
     },
     "treasury_2y": {
       "name": "13-Week Treasury Bill",
@@ -6971,14 +6963,6 @@
       "description": "CBOE 13-Week Treasury Bill Index (proxy for short-term rates)",
       "ticker": "^IRX",
       "data": [
-        [
-          1732687200000,
-          4.39
-        ],
-        [
-          1732860000000,
-          4.37
-        ],
         [
           1733119200000,
           4.38
@@ -8974,12 +8958,16 @@
         [
           1795759200000,
           4.15
+        ],
+        [
+          1796018400000,
+          4.15
         ]
       ],
       "latest": 4.15,
-      "change_1d_pct": -0.24,
-      "change_1w_pct": 0.0,
-      "change_1m_pct": 4.01
+      "change_1d_pct": 0.0,
+      "change_1w_pct": 0.73,
+      "change_1m_pct": 3.75
     },
     "gold": {
       "name": "Gold",
@@ -8987,10 +8975,6 @@
       "description": "Gold Futures",
       "ticker": "GC=F",
       "data": [
-        [
-          1732856400000,
-          2657.0
-        ],
         [
           1733115600000,
           2658.5
@@ -10993,13 +10977,17 @@
         ],
         [
           1795755600000,
-          3668.5
+          3639.6
+        ],
+        [
+          1796014800000,
+          3642.0
         ]
       ],
-      "latest": 3668.5,
-      "change_1d_pct": 3.75,
-      "change_1w_pct": -0.46,
-      "change_1m_pct": -9.46
+      "latest": 3642.0,
+      "change_1d_pct": 0.07,
+      "change_1w_pct": 3.6,
+      "change_1m_pct": -9.66
     },
     "vix": {
       "name": "VIX (Volatility Index)",
@@ -11007,14 +10995,6 @@
       "description": "CBOE Volatility Index - market fear gauge",
       "ticker": "^VIX",
       "data": [
-        [
-          1732687200000,
-          14.1
-        ],
-        [
-          1732860000000,
-          13.51
-        ],
         [
           1733119200000,
           13.34
@@ -13022,12 +13002,16 @@
         [
           1795759200000,
           23.81
+        ],
+        [
+          1796018400000,
+          21.96
         ]
       ],
-      "latest": 23.81,
-      "change_1d_pct": -11.16,
-      "change_1w_pct": -33.66,
-      "change_1m_pct": 38.43
+      "latest": 21.96,
+      "change_1d_pct": -7.77,
+      "change_1w_pct": -17.51,
+      "change_1m_pct": 13.08
     },
     "dxy": {
       "name": "US Dollar Index",
@@ -13035,10 +13019,6 @@
       "description": "US Dollar Index - dollar strength",
       "ticker": "DX-Y.NYB",
       "data": [
-        [
-          1732856400000,
-          105.74
-        ],
         [
           1733115600000,
           106.45
@@ -15042,17 +15022,21 @@
         [
           1795755600000,
           104.01
+        ],
+        [
+          1796014800000,
+          104.34
         ]
       ],
-      "latest": 104.01,
-      "change_1d_pct": 0.33,
-      "change_1w_pct": 0.11,
-      "change_1m_pct": 1.78
+      "latest": 104.34,
+      "change_1d_pct": 0.32,
+      "change_1w_pct": 0.51,
+      "change_1m_pct": 2.25
     }
   },
   "summary": {
     "yield_spread": {
-      "spread": 0.79,
+      "spread": 0.77,
       "inverted": false,
       "description": "10Y minus 13W Treasury yield. Negative = inverted yield curve (recession signal)"
     }
