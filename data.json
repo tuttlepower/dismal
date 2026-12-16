@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:18:00.513718+00:00",
+  "generated": "2026-12-16T21:29:29.743142+00:00",
   "metrics": {
     "spy": {
       "name": "S&P 500 ETF (SPY)",
@@ -7,10 +7,6 @@
       "description": "SPDR S&P 500 ETF Trust",
       "ticker": "SPY",
       "data": [
-        [
-          1734325200000,
-          593.1
-        ],
         [
           1734411600000,
           590.66
@@ -197,7 +193,7 @@
         ],
         [
           1740546000000,
-          583.08
+          583.09
         ],
         [
           1740632400000,
@@ -549,7 +545,7 @@
         ],
         [
           1751515200000,
-          616.96
+          616.95
         ],
         [
           1751860800000,
@@ -929,7 +925,7 @@
         ],
         [
           1763355600000,
-          658.57
+          658.56
         ],
         [
           1763442000000,
@@ -2009,13 +2005,17 @@
         ],
         [
           1797310800000,
-          NaN
+          688.57
+        ],
+        [
+          1797397200000,
+          696.15
         ]
       ],
-      "latest": NaN,
-      "change_1d_pct": NaN,
-      "change_1w_pct": NaN,
-      "change_1m_pct": NaN
+      "latest": 696.15,
+      "change_1d_pct": 1.1,
+      "change_1w_pct": -3.95,
+      "change_1m_pct": -5.92
     },
     "btc": {
       "name": "Bitcoin",
@@ -4940,14 +4940,18 @@
           45696.64
         ],
         [
+          1797292800000,
+          44234.39
+        ],
+        [
           1797379200000,
-          44559.97
+          43942.53
         ]
       ],
-      "latest": 44559.97,
-      "change_1d_pct": -2.49,
-      "change_1w_pct": -4.94,
-      "change_1m_pct": -25.42
+      "latest": 43942.53,
+      "change_1d_pct": -0.66,
+      "change_1w_pct": -6.37,
+      "change_1m_pct": -27.22
     },
     "treasury_10y": {
       "name": "10-Year Treasury Yield",
@@ -6954,12 +6958,20 @@
         [
           1797228000000,
           4.86
+        ],
+        [
+          1797314400000,
+          4.84
+        ],
+        [
+          1797400800000,
+          4.89
         ]
       ],
-      "latest": 4.86,
-      "change_1d_pct": -0.41,
-      "change_1w_pct": -2.8,
-      "change_1m_pct": -4.71
+      "latest": 4.89,
+      "change_1d_pct": 1.03,
+      "change_1w_pct": -1.01,
+      "change_1m_pct": -4.49
     },
     "treasury_2y": {
       "name": "13-Week Treasury Bill",
@@ -8966,12 +8978,20 @@
         [
           1797228000000,
           4.26
+        ],
+        [
+          1797314400000,
+          4.27
+        ],
+        [
+          1797400800000,
+          4.28
         ]
       ],
-      "latest": 4.26,
-      "change_1d_pct": 0.47,
-      "change_1w_pct": 0.71,
-      "change_1m_pct": 3.15
+      "latest": 4.28,
+      "change_1d_pct": 0.23,
+      "change_1w_pct": 0.94,
+      "change_1m_pct": 3.88
     },
     "gold": {
       "name": "Gold",
@@ -10993,13 +11013,13 @@
         ],
         [
           1797397200000,
-          3702.5
+          3677.3
         ]
       ],
-      "latest": 3702.5,
-      "change_1d_pct": -0.95,
-      "change_1w_pct": -2.61,
-      "change_1m_pct": -3.91
+      "latest": 3677.3,
+      "change_1d_pct": -1.63,
+      "change_1w_pct": -3.27,
+      "change_1m_pct": -4.56
     },
     "vix": {
       "name": "VIX (Volatility Index)",
@@ -13018,12 +13038,20 @@
         [
           1797228000000,
           24.61
+        ],
+        [
+          1797314400000,
+          25.4
+        ],
+        [
+          1797400800000,
+          23.74
         ]
       ],
-      "latest": 24.61,
-      "change_1d_pct": 5.85,
-      "change_1w_pct": 5.8,
-      "change_1m_pct": 27.51
+      "latest": 23.74,
+      "change_1d_pct": -6.54,
+      "change_1w_pct": 14.52,
+      "change_1m_pct": -6.76
     },
     "dxy": {
       "name": "US Dollar Index",
@@ -15040,19 +15068,23 @@
           105.92
         ],
         [
+          1797310800000,
+          105.72
+        ],
+        [
           1797397200000,
-          106.03
+          106.59
         ]
       ],
-      "latest": 106.03,
-      "change_1d_pct": 0.1,
-      "change_1w_pct": 1.23,
-      "change_1m_pct": 2.53
+      "latest": 106.59,
+      "change_1d_pct": 0.82,
+      "change_1w_pct": 1.85,
+      "change_1m_pct": 2.94
     }
   },
   "summary": {
     "yield_spread": {
-      "spread": 0.6,
+      "spread": 0.61,
       "inverted": false,
       "description": "10Y minus 13W Treasury yield. Negative = inverted yield curve (recession signal)"
     }
