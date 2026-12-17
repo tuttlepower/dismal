@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T21:29:29.743142+00:00",
+  "generated": "2026-12-17T18:10:51.148813+00:00",
   "metrics": {
     "spy": {
       "name": "S&P 500 ETF (SPY)",
@@ -145,7 +145,7 @@
         ],
         [
           1738904400000,
-          589.2
+          589.19
         ],
         [
           1739163600000,
@@ -193,7 +193,7 @@
         ],
         [
           1740546000000,
-          583.09
+          583.08
         ],
         [
           1740632400000,
@@ -545,7 +545,7 @@
         ],
         [
           1751515200000,
-          616.95
+          616.96
         ],
         [
           1751860800000,
@@ -741,7 +741,7 @@
         ],
         [
           1757649600000,
-          648.59
+          648.6
         ],
         [
           1757908800000,
@@ -2010,12 +2010,16 @@
         [
           1797397200000,
           696.15
+        ],
+        [
+          1797483600000,
+          717.15
         ]
       ],
-      "latest": 696.15,
-      "change_1d_pct": 1.1,
-      "change_1w_pct": -3.95,
-      "change_1m_pct": -5.92
+      "latest": 717.15,
+      "change_1d_pct": 3.02,
+      "change_1w_pct": 1.94,
+      "change_1m_pct": -2.09
     },
     "btc": {
       "name": "Bitcoin",
@@ -2023,10 +2027,6 @@
       "description": "Bitcoin USD",
       "ticker": "BTC-USD",
       "data": [
-        [
-          1734307200000,
-          106029.72
-        ],
         [
           1734393600000,
           106140.6
@@ -4945,13 +4945,17 @@
         ],
         [
           1797379200000,
-          43942.53
+          43988.54
+        ],
+        [
+          1797465600000,
+          46290.64
         ]
       ],
-      "latest": 43942.53,
-      "change_1d_pct": -0.66,
-      "change_1w_pct": -6.37,
-      "change_1m_pct": -27.22
+      "latest": 46290.64,
+      "change_1d_pct": 5.23,
+      "change_1w_pct": -2.75,
+      "change_1m_pct": -23.48
     },
     "treasury_10y": {
       "name": "10-Year Treasury Yield",
@@ -4959,10 +4963,6 @@
       "description": "CBOE 10-Year Treasury Note Yield Index",
       "ticker": "^TNX",
       "data": [
-        [
-          1734328800000,
-          4.4
-        ],
         [
           1734415200000,
           4.39
@@ -6966,12 +6966,16 @@
         [
           1797400800000,
           4.89
+        ],
+        [
+          1797487200000,
+          4.98
         ]
       ],
-      "latest": 4.89,
-      "change_1d_pct": 1.03,
-      "change_1w_pct": -1.01,
-      "change_1m_pct": -4.49
+      "latest": 4.98,
+      "change_1d_pct": 1.84,
+      "change_1w_pct": 1.01,
+      "change_1m_pct": -2.35
     },
     "treasury_2y": {
       "name": "13-Week Treasury Bill",
@@ -6979,10 +6983,6 @@
       "description": "CBOE 13-Week Treasury Bill Index (proxy for short-term rates)",
       "ticker": "^IRX",
       "data": [
-        [
-          1734328800000,
-          4.23
-        ],
         [
           1734415200000,
           4.24
@@ -8986,12 +8986,16 @@
         [
           1797400800000,
           4.28
+        ],
+        [
+          1797487200000,
+          4.28
         ]
       ],
       "latest": 4.28,
-      "change_1d_pct": 0.23,
+      "change_1d_pct": 0.0,
       "change_1w_pct": 0.94,
-      "change_1m_pct": 3.88
+      "change_1m_pct": 3.38
     },
     "gold": {
       "name": "Gold",
@@ -8999,10 +9003,6 @@
       "description": "Gold Futures",
       "ticker": "GC=F",
       "data": [
-        [
-          1734325200000,
-          2670.0
-        ],
         [
           1734411600000,
           2662.0
@@ -11013,13 +11013,17 @@
         ],
         [
           1797397200000,
-          3677.3
+          3638.8
+        ],
+        [
+          1797483600000,
+          3730.1
         ]
       ],
-      "latest": 3677.3,
-      "change_1d_pct": -1.63,
-      "change_1w_pct": -3.27,
-      "change_1m_pct": -4.56
+      "latest": 3730.1,
+      "change_1d_pct": 2.51,
+      "change_1w_pct": -0.42,
+      "change_1m_pct": -3.47
     },
     "vix": {
       "name": "VIX (Volatility Index)",
@@ -11027,10 +11031,6 @@
       "description": "CBOE Volatility Index - market fear gauge",
       "ticker": "^VIX",
       "data": [
-        [
-          1734328800000,
-          14.69
-        ],
         [
           1734415200000,
           15.87
@@ -13045,13 +13045,17 @@
         ],
         [
           1797400800000,
-          23.74
+          23.77
+        ],
+        [
+          1797487200000,
+          20.64
         ]
       ],
-      "latest": 23.74,
-      "change_1d_pct": -6.54,
-      "change_1w_pct": 14.52,
-      "change_1m_pct": -6.76
+      "latest": 20.64,
+      "change_1d_pct": -13.17,
+      "change_1w_pct": -21.31,
+      "change_1m_pct": -15.96
     },
     "dxy": {
       "name": "US Dollar Index",
@@ -13059,10 +13063,6 @@
       "description": "US Dollar Index - dollar strength",
       "ticker": "DX-Y.NYB",
       "data": [
-        [
-          1734325200000,
-          106.86
-        ],
         [
           1734411600000,
           106.96
@@ -15073,18 +15073,22 @@
         ],
         [
           1797397200000,
-          106.59
+          106.62
+        ],
+        [
+          1797483600000,
+          106.15
         ]
       ],
-      "latest": 106.59,
-      "change_1d_pct": 0.82,
-      "change_1w_pct": 1.85,
-      "change_1m_pct": 2.94
+      "latest": 106.15,
+      "change_1d_pct": -0.44,
+      "change_1w_pct": 0.45,
+      "change_1m_pct": 2.57
     }
   },
   "summary": {
     "yield_spread": {
-      "spread": 0.61,
+      "spread": 0.7,
       "inverted": false,
       "description": "10Y minus 13W Treasury yield. Negative = inverted yield curve (recession signal)"
     }
