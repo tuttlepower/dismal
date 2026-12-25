@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T19:21:18.049865+00:00",
+  "generated": "2026-12-25T19:10:10.103825+00:00",
   "metrics": {
     "spy": {
       "name": "S&P 500 ETF (SPY)",
@@ -693,7 +693,7 @@
         ],
         [
           1756958400000,
-          638.33
+          638.34
         ],
         [
           1757044800000,
@@ -925,7 +925,7 @@
         ],
         [
           1764046800000,
-          665.64
+          665.65
         ],
         [
           1764133200000,
@@ -1409,7 +1409,7 @@
         ],
         [
           1779336000000,
-          736.58
+          736.57
         ],
         [
           1779422400000,
@@ -2023,10 +2023,6 @@
       "description": "Bitcoin USD",
       "ticker": "BTC-USD",
       "data": [
-        [
-          1734998400000,
-          98676.09
-        ],
         [
           1735084800000,
           99299.2
@@ -4945,13 +4941,17 @@
         ],
         [
           1798070400000,
-          48420.16
+          49187.5
+        ],
+        [
+          1798156800000,
+          49420.15
         ]
       ],
-      "latest": 48420.16,
-      "change_1d_pct": 3.02,
-      "change_1w_pct": 2.92,
-      "change_1m_pct": -8.23
+      "latest": 49420.15,
+      "change_1d_pct": 0.47,
+      "change_1w_pct": 6.49,
+      "change_1m_pct": 8.96
     },
     "treasury_10y": {
       "name": "10-Year Treasury Yield",
@@ -8985,13 +8985,13 @@
         ],
         [
           1798092000000,
-          4.34
+          4.33
         ]
       ],
-      "latest": 4.34,
-      "change_1d_pct": 0.0,
-      "change_1w_pct": 1.4,
-      "change_1m_pct": 4.08
+      "latest": 4.33,
+      "change_1d_pct": -0.23,
+      "change_1w_pct": 1.17,
+      "change_1m_pct": 3.84
     },
     "gold": {
       "name": "Gold",
@@ -11023,10 +11023,6 @@
       "description": "CBOE Volatility Index - market fear gauge",
       "ticker": "^VIX",
       "data": [
-        [
-          1735020000000,
-          14.27
-        ],
         [
           1735192800000,
           14.73
@@ -15076,7 +15072,7 @@
   },
   "summary": {
     "yield_spread": {
-      "spread": 0.69,
+      "spread": 0.7,
       "inverted": false,
       "description": "10Y minus 13W Treasury yield. Negative = inverted yield curve (recession signal)"
     }
